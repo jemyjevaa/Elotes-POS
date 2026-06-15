@@ -1,0 +1,6 @@
+{
+  "name": "Eloteria POS",
+  "description": "Un punto de venta y gestor de negocio minimalista y artesanal para una elotería.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

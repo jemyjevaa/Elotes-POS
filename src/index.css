@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;650;800&family=JetBrains+Mono:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-bento-bg: #F8F7F2;
+  --color-bento-dark: #1c1917;
+  --color-bento-yellow: #FDE68A;
+  --color-bento-yellow-light: #fefce8;
+}
+
+/* Custom Bento Classes */
+.bento-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card-hover {
+  cursor: pointer;
+}
+.bento-card-hover:hover {
+  border-color: #FDE68A;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px -8px rgba(28, 25, 23, 0.04);
+}
+
+.product-bento-btn {
+  border: 1px solid #f3f4f6;
+  border-radius: 16px;
+  padding: 16px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  background: #ffffff;
+}
+
+.product-bento-btn:hover {
+  background-color: #fefce8;
+  border-color: #fde68a;
+  transform: scale(1.015);
+}
+
+.bento-accent-yellow {
+  background-color: #FDE68A;
+  color: #78350F;
+}
+
+.bento-accent-dark {
+  background-color: #1c1917;
+  color: #ffffff;
+}
+
+.bento-label-sm {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.65;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.bento-title-lg {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.bento-pill {
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@keyframes bounce-subtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-bounce-subtle {
+  animation: bounce-subtle 3s ease-in-out infinite;
+}
+
+/* Scrollbar behaviors */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
